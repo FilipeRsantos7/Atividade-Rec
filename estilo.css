@@ -1,0 +1,17 @@
+html {
+border: 4px;
+background-color: rgb(0, 0, 0);
+padding: 20px;
+margin-top: 20px;
+width: 1000px;
+}
+
+p {
+font-size: 25px;
+font-family: "Merriweather";
+color: blue;
+}
+h1 {
+    color: aqua;
+    font-size: 35px;
+}

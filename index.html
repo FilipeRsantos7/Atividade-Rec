@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Atividade Recuperação</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <h1>Atividade Recuperação</h1>
+<section id="resultado"></section>
+<script>
+    let numeros = []
+    for (let i = 0; i < 5; i++) {
+        let n = Number(prompt(`Digite o ${i+1}º número:`))
+        numeros.push(n)
+    }
+    let soma = 0
+    let maior = numeros[0]
+    let menor = numeros[0]
+ 
+    for (let i = 0; i < numeros.length; i++) {
+        soma += numeros[i]
+        if (numeros[i] > maior) {
+            maior = numeros[i]
+        }
+        if (numeros[i] < menor) {
+            menor = numeros[i]
+        }
+    }
+    let media = soma / numeros.length
+    document.getElementById("resultado").innerHTML = `<p>Soma dos números: ${soma}</p>
+<p>Média: ${media}</p>
+<p>Maior número: ${maior}</p>
+<p>Menor número: ${menor}</p>`
+</script>
+ 
+</body>
+</html>
